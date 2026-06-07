@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+ultralytics
+opencv-python-headless
+numpy
+python-multipart
+pillow
+mysql-connector-python
+pytz
